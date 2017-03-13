@@ -1,4 +1,10 @@
-### Run weather-10kb locally
+# Overview of steps
+  1. Set up your development environment
+  1. Sign up for a couple API keys, which will provide weather and location data.
+  1. Run it locally
+  1. If you're interested in hosting weather-10kb on your website, please see [deploying](https://github.com/JulianNorton/weather-10kb/wiki/Deploying-weather-10kb).
+
+## Run weather-10kb locally
 1. [Install node.js](https://nodejs.org/en/download/)
   * if you have [homebrew](http://brew.sh/), `brew install node`
 1. clone repo via terminal: `git clone https://github.com/JulianNorton/weather-10kb.git`
