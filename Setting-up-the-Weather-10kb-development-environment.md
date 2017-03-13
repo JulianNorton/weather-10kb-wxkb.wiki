@@ -1,5 +1,5 @@
 # Setting up weather-10kb development environment
-#### Run weather-10kb locally
+### Run weather-10kb locally
 1. [Install node.js](https://nodejs.org/en/download/)
   * if you have [homebrew](http://brew.sh/), `brew install node`
 1. clone repo via terminal: `git clone https://github.com/JulianNorton/weather-10kb.git`
@@ -16,7 +16,7 @@
   * It should show an error when loaded "Error: Unable to determine location based on IP address.", that's normal!
 
 
-## Modify & Compile CSS
+### Modify & Compile CSS
   * `styles-compiler.scss` compiles into `main.css` using [node-sass](https://npmjs.org/package/node-sass)
   * `npm run watch-css` Automatically compiles css whenever there's a change to the `.scss`
   * `npm run build-css` If you want to compile css once 
