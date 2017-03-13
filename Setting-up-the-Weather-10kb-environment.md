@@ -20,3 +20,5 @@
   * `npm run watch-css` Automatically compiles css whenever there's a change to the `.scss`
   * `npm run build-css` If you want to compile css once 
   * `npm rebuild node-sass` if you're switching branches a lot this can fix node-sass crashes.
+
+If you get stuck, [let us know](https://github.com/JulianNorton/weather-10kb/issues) so we can help!
