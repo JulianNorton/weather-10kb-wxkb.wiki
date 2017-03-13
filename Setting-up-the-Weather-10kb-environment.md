@@ -1,4 +1,3 @@
-# Setting up weather-10kb development environment
 ### Run weather-10kb locally
 1. [Install node.js](https://nodejs.org/en/download/)
   * if you have [homebrew](http://brew.sh/), `brew install node`
