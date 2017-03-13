@@ -21,4 +21,5 @@
   * `npm run build-css` If you want to compile css once 
   * `npm rebuild node-sass` if you're switching branches a lot this can fix node-sass crashes.
 
+### Need help?
 If you get stuck, [let us know](https://github.com/JulianNorton/weather-10kb/issues) so we can help!
