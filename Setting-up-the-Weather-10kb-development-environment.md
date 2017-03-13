@@ -1,6 +1,5 @@
 # Setting up weather-10kb development environment
-
-# Run wxkb.io locally
+#### Run weather-10kb locally
 1. [Install node.js](https://nodejs.org/en/download/)
   * if you have [homebrew](http://brew.sh/), `brew install node`
 1. clone repo via terminal: `git clone https://github.com/JulianNorton/weather-10kb.git`
