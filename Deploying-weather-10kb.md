@@ -1,4 +1,4 @@
-Weather-10kb is a node application, so as long as node is installed on the server it can run.
+Weather-10kb is a node application, so as long as node is installed on the server, it can run.
 
 This documentation really sucks, but here is a brief overview of the commands to get set-up:
 
