@@ -21,7 +21,7 @@ Then the test script will always use those keys and you can simply type:
 npm test
 ```
 
-## Local accessibility tests
+## Accessibility tests
 For automated accessibility testing, the project uses tenon.io. Since this is a paid service, you are not obliged to obtain an API key for local development. The corresponding checks will be skipped if there is no key present.
 
 Tenon.io tests are run during the build after you create a pull request. If you happen to have access to the tenon.io API and want to test locally, add the key to your environment with TENON_API_KEY=<key>.
