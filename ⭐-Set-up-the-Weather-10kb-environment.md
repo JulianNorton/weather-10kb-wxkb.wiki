@@ -9,12 +9,12 @@
     * if you have [homebrew](http://brew.sh/), `brew install node`
 1. clone repo via terminal: `git clone https://github.com/JulianNorton/weather-10kb.git`
 1. cd into the weather-10kb folder: `cd weather-10kb`
-1. install required packages: `npm install`
+1. install required packages: `npm install` or `yarn`
 1. [Sign up for a dark sky API key](https://darksky.net/dev/register?wxkb)
 1. Turn on local version: `DARK_SKY_API_KEY=<key> npm start` †
     * Replace `<key>` with whatever your API key is
     * † Google api key will increase rate limit for the npm package `node-geocoder` see: https://github.com/JulianNorton/weather-10kb/issues/62 if you have issues.
-    * `DARK_SKY_API_KEY=<key> GOOGLE_API_KEY=<key> npm start` to run it locally with the google key
+    * `DARK_SKY_API_KEY=<key> GOOGLE_API_KEY=<key> npm start` (or `yarn start`) to run it locally with the google key
 1. go to http://localhost:5000
     * It should show an error when loaded "Error: Unable to determine location based on IP address.", that's normal!
 
